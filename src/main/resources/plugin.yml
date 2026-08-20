@@ -1,0 +1,17 @@
+name: hypecode-nagroda
+version: ${version}
+main: io.hypecode.nagroda.HypecodeNagroda
+api-version: '1.20'
+author: dawio
+commands:
+  discordnagroda:
+    description: Odbiera nagrodę z Discorda.
+    usage: /<command>
+    permission: hypecode.nagroda.odbierz
+permissions:
+  hypecode.nagroda.odbierz:
+    description: Pozwala graczom odbierać nagrody z Discorda.
+    default: true
+  hypecode.nagroda.admin:
+    description: Pozwala administratorom przeładować plugin.
+    default: op

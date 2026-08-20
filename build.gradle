@@ -1,0 +1,37 @@
+plugins {
+    id 'java'
+    id 'com.github.johnrengelman.shadow' version '8.1.1'
+}
+
+group = 'io.hypecode.logowanie'
+version = '1.0-SNAPSHOT'
+
+java {
+    toolchain.languageVersion = JavaLanguageVersion.of(21)
+}
+
+repositories {
+    mavenCentral()
+    maven { url 'https://repo.papermc.io/repository/maven-public/' }
+}
+
+dependencies {
+    compileOnly 'io.papermc.paper:paper-api:1.21.4-R0.1-SNAPSHOT'
+}
+
+defaultTasks 'clean', 'build'
+
+processResources {
+    def props = [
+            version: version
+    ]
+    inputs.properties props
+    // Nowoczesny sposób filtrowania zasobów, kompatybilny z nowszymi wersjami Gradle
+    filter(java.util.HashMap, props)
+}
+
+tasks.shadowJar {
+    archiveClassifier.set('')
+    relocate 'com.google.common', 'io.hypecode.logowanie.libs.google.common'
+    // Example if shading is needed later, and we need to ensure it's compatible with Java 21
+}

@@ -1,0 +1,55 @@
+# Włącz/Wyłącz integrację z Discordem.
+discord-enabled: true
+
+# Token bota Discord. Wymagany, jeśli discord-enabled jest ustawione na true.
+# Jak zdobyć token bota: https://discord.com/developers/applications
+bot-token: "TWÓJ_TOKEN_BOTA_DISCORD"
+
+# ID kanału Discord, na który ma być wysłany embed po uruchomieniu pluginu.
+# Jak zdobyć ID kanału: Włącz tryb dewelopera w Discordzie (Ustawienia użytkownika -> Zaawansowane), następnie kliknij prawym przyciskiem myszy na kanał i wybierz 'Kopiuj ID'.
+channel-id: "ID_KANAŁU_DISCORD"
+
+# Nazwa pluginu wyświetlana w embedzie Discord.
+plugin-name-display: "Hypecode Nagroda Discord"
+
+# Tytuł embeda wysyłanego na Discord po uruchomieniu pluginu.
+embed-title: "Plugin Hypecode Nagroda został uruchomiony!"
+
+# Opis embeda wysyłanego na Discord po uruchomieniu pluginu.
+embed-description: "Serwer zintegrowany z Discordem czeka na graczy! Plugin do nagród Discorda jest aktywny."
+
+# Kolor embeda w formacie dziesiętnym RGB (np. 16711680 dla czerwonego, 65280 dla zielonego, 255 dla niebieskiego).
+# Możesz użyć strony takiej jak https://htmlcolorcodes.com/color-picker/ do znalezienia koloru i skopiowania wartości 'Decimal'.
+embed-color-decimal: 65280 # Domyślnie zielony
+
+# Adres URL obrazka, który pojawi się jako miniatura w embedzie (opcjonalne).
+# Pamiętaj, że Discord buforuje miniaturki, więc zmiana może nie być natychmiast widoczna.
+embed-thumbnail-url: "https://i.imgur.com/your-image.png" # Przykład: https://i.imgur.com/Qj4d8bU.png
+
+# Adres URL obrazka, który pojawi się jako stopka w embedzie (opcjonalne).
+embed-footer-icon-url: "https://i.imgur.com/your-footer-image.png"
+
+# Tekst stopki w embedzie.
+embed-footer-text: "Zasilane przez Hypecode Nagroda | Dawio"
+
+# Komenda konsolowa do wykonania, gdy gracz odbierze nagrodę.
+# Użyj {PLAYER_NAME} jako placeholder dla nazwy gracza.
+# Przykład: 'give {PLAYER_NAME} diamond 10'
+# Przykład z innym pluginem: 'eco give {PLAYER_NAME} 1000'
+reward-command: "give {PLAYER_NAME} minecraft:diamond 5"
+
+# Wiadomość wysyłana do gracza po pomyślnym odebraniu nagrody.
+# Obsługuje kody kolorów Paper (&c, &a, itd.).
+reward-success-message: "<green>Pomyślnie odebrano nagrodę z Discorda! Sprawdź swój ekwipunek."
+
+# Wiadomość wysyłana do gracza, jeśli wystąpi błąd podczas odbierania nagrody.
+reward-error-message: "<red>Nie udało się odebrać nagrody. Skontaktuj się z administracją serwera."
+
+# Wiadomość wyświetlana graczowi, jeśli Discord nie jest włączony lub poprawnie skonfigurowany.
+discord-disabled-message: "<red>Integracja z Discordem jest wyłączona lub niepoprawnie skonfigurowana."
+
+# Wiadomości dla komendy reload
+reload-success: "<green>Konfiguracja pluginu Hypecode Nagroda została przeładowana!"
+reload-fail: "<red>Błąd podczas przeładowywania konfiguracji pluginu! Sprawdź konsolę."
+no-permission: "<red>Nie masz uprawnień do użycia tej komendy."
+player-only: "<red>Tylko gracze mogą używać tej komendy."

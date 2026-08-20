@@ -1,0 +1,59 @@
+plugins {
+    id 'java'
+    id 'com.github.johnrengelman.shadow' version '8.1.1'
+}
+
+group 'io.hypecode'
+version '1.0-SNAPSHOT'
+
+java {
+    sourceCompatibility = JavaVersion.VERSION_21
+    targetCompatibility = JavaVersion.VERSION_21
+}
+
+repositories {
+    mavenCentral()
+    maven { url 'https://repo.papermc.io/repository/maven-public/' }
+    maven { url 'https://oss.sonatype.org/content/repositories/snapshots' }
+}
+
+dependencies {
+    compileOnly 'io.papermc.paper:paper-api:1.21.4-R0.1-SNAPSHOT'
+    implementation 'net.dv8tion:JDA:5.0.0-beta.23' // JDA for Discord API interaction
+}
+
+defaultTasks 'clean', 'build'
+
+// ShadowJar configuration
+shadowJar {
+    archiveClassifier.set('')
+    // Relocate JDA and its dependencies to avoid conflicts
+    relocate 'net.dv8tion.jda', 'io.hypecode.nagroda.libs.jda'
+    relocate 'okio', 'io.hypecode.nagroda.libs.okio'
+    relocate 'okhttp3', 'io.hypecode.nagroda.libs.okhttp3'
+    relocate 'com.fasterxml.jackson', 'io.hypecode.nagroda.libs.fasterxml.jackson'
+    relocate 'org.json', 'io.hypecode.nagroda.libs.org.json'
+}
+
+// Ensure shadowJar runs after the default build task
+build {
+    dependsOn shadowJar
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+}
+
+// Process resources to replace tokens like ${version} in plugin.yml
+processResources {
+    def pluginYml = project.file('src/main/resources/plugin.yml')
+    if (pluginYml.exists()) {
+        from(pluginYml) {
+            expand(project.properties)
+            rename 'plugin.yml', 'plugin.yml'
+        }
+    }
+    from(sourceSets.main.resources.srcDirs) {
+        exclude 'plugin.yml'
+    }
+}

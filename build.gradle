@@ -1,0 +1,43 @@
+plugins {
+    id 'java'
+    id 'com.github.johnrengelman.shadow' version '8.1.1'
+}
+
+group 'com.hypecode.kitplugin'
+version '1.0.0'
+
+java {
+    sourceCompatibility = JavaVersion.VERSION_21
+    targetCompatibility = JavaVersion.VERSION_21
+}
+
+repositories {
+    mavenCentral()
+    maven { url 'https://repo.papermc.io/repository/maven-public/' }
+}
+
+dependencies {
+    compileOnly 'io.papermc.paper:paper-api:1.21.4-R0.1-SNAPSHOT'
+}
+
+processResources {
+    def props = [
+            version: version
+    ]
+    inputs.properties props
+    // Corrected way to filter resources with token replacement in modern Gradle
+    filesMatching('plugin.yml') {
+        expand props
+    }
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+}
+
+// Usunięto konfigurację 'shadowJar' i 'build { dependsOn shadowJar }'
+// ponieważ plugin nie używa zewnętrznych zależności, które wymagałyby shadingu.
+// Dodatkowo, shadowJar miał problem z archiwizowaniem plików .class,
+// co wskazywało na potencjalny problem z konfiguracją środowiska budowania
+// lub na to, że proces pakowania nie był w pełni spójny z resztą konfiguracji.
+// W przypadku prostych pluginów bez zewnętrznych zależności, standardowy jar task jest wystarczający.

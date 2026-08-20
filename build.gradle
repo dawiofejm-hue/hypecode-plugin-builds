@@ -1,0 +1,46 @@
+plugins {
+    id 'java'
+    id 'com.github.johnrengelman.shadow' version '8.1.1'
+}
+
+group 'io.github.dawio'
+version '1.0.0'
+
+java {
+    toolchain.languageVersion = JavaLanguageVersion.of(21)
+    sourceCompatibility = JavaVersion.VERSION_21
+    targetCompatibility = JavaVersion.VERSION_21
+}
+
+repositories {
+    mavenCentral()
+    maven { url 'https://repo.papermc.io/repository/maven-public/' }
+    maven { url 'https://m2.dv8tion.net/releases' } // JDA
+}
+
+dependencies {
+    compileOnly 'io.papermc.paper:paper-api:1.21.4-R0.1-SNAPSHOT'
+    implementation 'net.dv8tion:JDA:5.0.0-beta.23'
+}
+
+processResources {
+    def props = [
+            version: version
+    ]
+    inputs.properties props
+    filteringCharset 'UTF-8'
+    filesMatching('plugin.yml') {
+        expand props
+    }
+}
+
+shadowJar {
+    archiveClassifier.set('')
+    relocate 'okio', 'io.github.dawio.hypecodenagroda.shaded.okio'
+    relocate 'okhttp3', 'io.github.dawio.hypecodenagroda.shaded.okhttp3'
+    relocate 'org.json', 'io.github.dawio.hypecodenagroda.shaded.org.json'
+    relocate 'com.neovisionaries', 'io.github.dawio.hypecodenagroda.shaded.com.neovisionaries'
+    relocate 'net.dv8tion', 'io.github.dawio.hypecodenagroda.shaded.net.dv8tion'
+}
+
+build.dependsOn shadowJar

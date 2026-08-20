@@ -1,0 +1,14 @@
+name: hypecode-nagroda
+version: ${version}
+main: io.github.dawio.hypecodenagroda.HypeCodeNagroda
+api-version: '1.21'
+author: dawio
+commands:
+  odeberznagrode:
+    description: Odbiera nagrode Discord.
+    usage: /odeberznagrode
+    permission: hypecodenagroda.odbierz
+permissions:
+  hypecodenagroda.odbierz:
+    description: Pozwala graczom odbierac nagrode Discord.
+    default: true

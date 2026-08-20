@@ -1,0 +1,6 @@
+name: DeathDropLoot
+version: '${version}'
+main: com.kodari.deathdroploot.DeathDropLootPlugin
+api-version: '1.20'
+author: HYPECODE
+description: Returns 2 random items to the player upon death, killer gets the rest.

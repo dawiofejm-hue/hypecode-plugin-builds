@@ -1,0 +1,23 @@
+# Domyślna konfiguracja HypecodeLogowanie
+
+# Ustawienia wiadomości
+messages:
+  # Nazwa serwera wyświetlana w prefiksie wiadomości
+  server-name: '&bSerwer'
+
+# Ustawienia pluginu
+settings:
+  # Czas (w sekundach), po którym niezalogowany gracz zostanie wyrzucony.
+  login-timeout-seconds: 120
+  # Włącz / wyłącz automatyczne logowanie dla graczy premium (z wykupionym kontem Minecraft).
+  # Działa, gdy serwer jest w trybie online (online-mode=true w server.properties).
+  # W trybie offline (online-mode=false), gracze wymienieni w 'premium-players' są traktowani jako premium.
+  # Gracz premium, który zarejestrował już hasło, nadal będzie musiał się zalogować manualnie.
+  enable-premium-login: false
+  # Lista graczy, którzy w trybie offline (online-mode=false) są traktowani jako premium.
+  # Jeśli enable-premium-login jest włączone, ci gracze będą próbowali automatycznego logowania,
+  # chyba że mają już zarejestrowane hasło (pod ich online-mode UUID).
+  # Nazwy graczy nie są case-sensitive.
+  premium-players:
+    - 'Notch'
+    - 'Dinnerbone'

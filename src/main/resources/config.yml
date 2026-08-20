@@ -1,0 +1,52 @@
+# Domyślna konfiguracja HypecodeLogowanie
+
+# Ustawienia wiadomości
+messages:
+  # Nazwa serwera wyświetlana w prefiksie wiadomości
+  server-name: '<dark_purple><bold>HYPE</bold><white><bold>CODE</bold>' # Zmieniono na format MiniMessage
+  # Wiadomość o wyrzuceniu gracza próbującego zalogować się jako premium w trybie offline
+  premium-kick: '<red>Nie możesz zalogować się na konto premium w trybie offline. Proszę użyć konta non-premium.'
+  # Wiadomość o wyrzuceniu gracza, który nie zalogował się w wyznaczonym czasie
+  kick-timeout: '<red>Nie zalogowano w czasie. Zostajesz wyrzucony.'
+
+  # Wiadomości dotyczące rejestracji i logowania
+  already-logged-in: '<red>Jesteś już zalogowany!'
+  already-registered: '<red>Jesteś już zarejestrowany. Zaloguj się!</red>'
+  not-registered: '<red>Nie jesteś zarejestrowany. Użyj /register <hasło> <hasło>.</red>'
+  register-usage: '<red>Użycie: /register <hasło> <powtórz_hasło></red>'
+  login-usage: '<red>Użycie: /login <hasło></red>'
+  passwords-mismatch: '<red>Hasła nie pasują do siebie!</red>'
+  password-too-short: '<red>Hasło jest za krótkie! Minimalna długość to 3 znaki.</red>'
+  register-success: '<green>Pomyślnie zarejestrowano i zalogowano!</green>'
+  login-success: '<green>Pomyślnie zalogowano!</green>'
+  login-failed: '<red>Nieprawidłowe hasło!</red>'
+  not-logged-in-action: '<red>Musisz się zalogować, aby to zrobić!</red>'
+  prompt-login: '<red>Jesteś zarejestrowany. Zaloguj się komendą /login <hasło>.</red>'
+  prompt-register: '<red>Nie jesteś zarejestrowany. Zarejestruj się komendą /register <hasło> <hasło>.</red>'
+  auto-login-premium: '<green>Zalogowano automatycznie jako konto PREMIUM.</green>'
+
+  # Ustawienia tytułów wyświetlanych po zalogowaniu/rejestracji
+  titles:
+    # Tytuł dla gracza premium po zalogowaniu
+    login-premium-title: '<gradient:#FF0000:#FFFF00>Witaj na serwerze!</gradient>'
+    login-premium-subtitle: '<white>Zalogowano z konta <green>PREMIUM</green></white>'
+    # Tytuł dla gracza non-premium po zalogowaniu
+    login-nopremium-title: '<gradient:#FF0000:#FFFF00>Witaj na serwerze!</gradient>'
+    login-nopremium-subtitle: '<white>Zalogowano z konta <red>NO-PREMIUM</red></white>'
+    # Tytuł po rejestracji
+    register-title: '<dark_purple><bold>REJESTRACJA</bold>'
+    register-subtitle: '<white>Pomyślnie Założono <green><bold>Konto</bold></green></white>'
+
+
+# Ustawienia pluginu
+settings:
+  # Czas (w sekundach), po którym niezalogowany gracz zostanie wyrzucony.
+  login-timeout-seconds: 120
+  # Włącz / wyłącz automatyczne logowanie dla graczy premium (z wykupionym kontem Minecraft).
+  # Działa, gdy serwer jest w trybie online (online-mode=true w server.properties).
+  # W trybie offline (online-mode=false), ta opcja umożliwia auto-logowanie dla graczy, którzy
+  # łączą się z serwerem w trybie offline używając Launchera Premium i którzy nie mają zarejestrowanego hasła.
+  # Gracz premium, który zarejestrował już hasło, nadal będzie musiał się zalogować manualnie.
+  # UWAGA: W trybie offline, autoryzacja premium jest realizowana poprzez sprawdzenie, czy UUID gracza
+  # odpowiada rzeczywistemu UUID konta premium Minecraft (czyli czy gracz łączy się z konta premium).
+  enable-premium-login: true

@@ -1,0 +1,50 @@
+plugins {
+    id 'java'
+    id 'com.github.johnrengelman.shadow' version '8.1.1'
+}
+
+group = 'io.hypecode.logowanie'
+version = '1.0-SNAPSHOT'
+
+java {
+    toolchain.languageVersion = JavaLanguageVersion.of(21)
+}
+
+repositories {
+    mavenCentral()
+    maven { url 'https://repo.papermc.io/repository/maven-public/' }
+}
+
+dependencies {
+    compileOnly 'io.papermc.paper:paper-api:1.21.4-R0.1-SNAPSHOT'
+}
+
+defaultTasks 'clean', 'build'
+
+// Zastąpienie przestarzałego 'filter' na nowoczesne filtrowanie zasobów
+tasks.processResources {
+    def props = [
+            version: project.version
+    ]
+    // Użycie replaceTokens do podstawiania wartości w zasobach
+    // Wymaga, aby zasoby (np. plugin.yml) używały tokenów np. @version@
+    // LUB po prostu używamy bezpośrednio właściwości projektu, jak w plugin.yml z '${version}'
+    // Jeśli plugin.yml już używa '${version}', to processResources samo podstawia, o ile `from` i `into` są odpowiednio ustawione.
+    // Dla ${version} w plugin.yml, domyślna konfiguracja Gradle do processResources z `expand` powinna zadziałać.
+
+    // Jeśli potrzebne jest filtrowanie z mapy, np. dla @token@:
+    // from(sourceSets.main.resources.srcDirs) {
+    //     include '**/*.yml'
+    //     expand(props)
+    // }
+
+    // W tym przypadku plugin.yml używa ${version}, co jest automatycznie obsługiwane przez standardowe processResources.
+    // Możemy po prostu usunąć problematyczny blok filter, a Gradle sam podstawieni wersję.
+    // Brak dodatkowej konfiguracji dla processResources w tym przypadku jest OK.
+}
+
+tasks.shadowJar {
+    archiveClassifier.set('')
+    relocate 'com.google.common', 'io.hypecode.logowanie.libs.google.common'
+    // Example if shading is needed later, and we need to ensure it's compatible with Java 21
+}

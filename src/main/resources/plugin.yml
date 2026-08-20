@@ -1,0 +1,24 @@
+name: HYPECODE-LOGOWANIE
+version: '${version}'
+main: io.hypecode.logowanie.HypecodeLogowanie
+api-version: '1.21'
+authors: [HYPECODE]
+description: Plugin do logowania premium/cracked dla backendu offline-mode z Velocity/BungeeCord.
+commands:
+  register:
+    description: Rejestruje konto.
+    usage: /<command> <haslo> <powtorz_haslo>
+    permission: hypelogi.register
+    permission-message: Nie masz uprawnien do tej komendy.
+  login:
+    description: Loguje do konta.
+    usage: /<command> <haslo>
+    permission: hypelogi.login
+    permission-message: Nie masz uprawnien do tej komendy.
+permissions:
+  hypelogi.register:
+    description: Pozwala na uzycie komendy /register.
+    default: true
+  hypelogi.login:
+    description: Pozwala na uzycie komendy /login.
+    default: true

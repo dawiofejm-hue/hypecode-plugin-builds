@@ -1,0 +1,12 @@
+# HYPECODE-LOGOWANIE Configuration
+
+database:
+  type: YAML # Supported: YAML (for now). Future: MySQL
+  # mysql:
+  #   host: localhost
+  #   port: 3306
+  #   database: minecraft
+  #   username: user
+  #   password: password
+
+login-timeout-seconds: 30 # Czas w sekundach, po którym gracz zostanie wyrzucony, jeśli się nie zaloguje/zarejestruje.

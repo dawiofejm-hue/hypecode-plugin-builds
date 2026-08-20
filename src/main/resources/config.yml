@@ -1,0 +1,52 @@
+messages:
+  prefix: '&8[&eHypeLogin&8]'
+  login_required: '&cMusisz się zalogować/zarejestrować zanim będziesz mógł się poruszać!'
+  login_timeout_kick: '&cCzas na logowanie minął! Zostałeś wyrzucony z serwera.'
+  login_timeout_kick_message: 'Czas na logowanie minął! Spróbuj ponownie.'
+  command_console_only: '&cNie możesz używać tej komendy z konsoli.'
+  command_usage_login: '&cUżycie: /login <haslo>'
+  command_usage_register: '&cUżycie: /register <haslo> <powtorz_haslo>'
+  premium_auto_registered: '&aTwoje konto premium zostało automatycznie zarejestrowane.'
+  premium_auto_logged_in: '&aZalogowano automatycznie (premium).'
+  cracked_login_prompt: '&eWitaj! Jesteś graczem no-premium. Użyj &a/login <haslo> &eżeby się zalogować.'
+  cracked_register_prompt: '&eWitaj! Jesteś graczem no-premium. Użyj &a/register <haslo> <powtorz_haslo> &eżeby się zarejestrować.'
+  cracked_movement_restriction: '&cNie możesz się poruszać ani używać komend do momentu zalogowania.'
+  not_pending_login: '&cNie musisz się logować.'
+  not_registered: '&cNie jesteś zarejestrowany. Użyj /register <haslo> <powtorz_haslo>.'
+  invalid_password: '&cNieprawidłowe hasło. Spróbuj ponownie.'
+  login_success: '&aPomyślnie zalogowano!'
+  already_registered: '&cJesteś już zarejestrowany. Użyj /login <haslo>.'
+  password_too_short: '&cHasło musi mieć co najmniej %min_password_length% znaków.'
+  passwords_do_not_match: '&cHasła nie pasują do siebie. Spróbuj ponownie.'
+  register_success: '&aPomyślnie zarejestrowano! Zostałeś automatycznie zalogowany.'
+  command_blocked_not_logged_in: '&cMusisz się zalogować/zarejestrować zanim będziesz mógł używać komend.'
+  premium_blocked_login_commands: '&aJesteś graczem premium, zostałeś zalogowany automatycznie. Nie musisz używać tych komend.'
+  kicked_by_premium_player: '&cTwój nick został przejęty przez gracza premium! Zostajesz wyrzucony.'
+
+settings:
+  login_timeout_seconds: 30
+  min_password_length: 6
+  default_gamemode_after_login: 'SURVIVAL'
+  # Czy gracze powinni być teleportowani na spawn po zalogowaniu? (true/false)
+  # Jeśli false, zostaną w miejscu, w którym się pojawili.
+  teleport_to_spawn_on_login: true
+  # Kolor nagłówka title message
+  title_header_color: '#D4AF37'
+  # Casy animacji title message (fade in, stay, fade out) w milisekundach
+  title_fade_in_ms: 500
+  title_stay_ms: 2000
+  title_fade_out_ms: 500
+
+database:
+  type: 'YAML' # Dostępne: 'YAML', 'MYSQL'
+  mysql:
+    host: 'localhost'
+    port: 3306
+    database: 'minecraft'
+    username: 'root'
+    password: 'password'
+    # Czy baza danych powinna używać SSL?
+    useSSL: false
+    # Czy baza danych powinna wymagać weryfikacji SSL certyfikatu?
+    verifyServerCertificate: false
+

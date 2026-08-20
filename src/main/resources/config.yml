@@ -1,0 +1,40 @@
+# Domyślna konfiguracja HypecodeLogowanie
+
+# Ustawienia wiadomości
+messages:
+  # Nazwa serwera wyświetlana w prefiksie wiadomości
+  server-name: '&a&lHYPE&F&lCODE'
+  # Wiadomość o wyrzuceniu gracza próbującego zalogować się jako premium w trybie offline
+  premium-kick: '<red>Nie możesz zalogować się na konto premium w trybie offline. Proszę użyć konta non-premium.'
+
+  # Ustawienia tytułów wyświetlanych po zalogowaniu/rejestracji
+  titles:
+    # Tytuł dla gracza premium po zalogowaniu
+    login-premium-title: '<gradient:#FF0000:#FFFF00>Witaj na serwerze!</gradient>'
+    login-premium-subtitle: '<white>Zalogowano z konta <green>PREMIUM</green></white>'
+    # Tytuł dla gracza non-premium po zalogowaniu
+    login-nopremium-title: '<gradient:#FF0000:#FFFF00>Witaj na serwerze!</gradient>'
+    login-nopremium-subtitle: '<white>Zalogowano z konta <red>NO-PREMIUM</red></white>'
+    # Tytuł po rejestracji
+    register-title: '&d&lREJESTRACJA'
+    register-subtitle: '&fPomyslnie Zalozono &a&lKonto'
+
+
+# Ustawienia pluginu
+settings:
+  # Czas (w sekundach), po którym niezalogowany gracz zostanie wyrzucony.
+  login-timeout-seconds: 120
+  # Włącz / wyłącz automatyczne logowanie dla graczy premium (z wykupionym kontem Minecraft).
+  # Działa, gdy serwer jest w trybie online (online-mode=true w server.properties).
+  # W trybie offline (online-mode=false), gracze wymienieni w 'premium-players' są traktowani jako premium.
+  # Gracz premium, który zarejestrował już hasło, nadal będzie musiał się zalogować manualnie.
+  # UWAGA: Jeśli enable-premium-login jest true i serwer jest w trybie offline,
+  # gracze próbujący zalogować się na nicki z listy 'premium-players' zostaną wyrzuceni.
+  enable-premium-login: false
+  # Lista graczy, którzy w trybie offline (online-mode=false) są traktowani jako premium.
+  # Jeśli enable-premium-login jest włączone, ci gracze będą próbowali automatycznego logowania,
+  # chyba że mają już zarejestrowane hasło (pod ich online-mode UUID).
+  # Nazwy graczy nie są case-sensitive.
+  premium-players:
+    - 'Notch'
+    - 'Dinnerbone'

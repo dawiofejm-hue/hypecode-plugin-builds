@@ -1,0 +1,46 @@
+plugins {
+    id 'java'
+    id 'com.github.johnrengelman.shadow' version '8.1.1'
+}
+
+group 'pl.hypecode'
+version '1.0-SNAPSHOT'
+
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(21)
+    }
+}
+
+repositories {
+    mavenCentral()
+    maven { url 'https://repo.papermc.io/repository/maven-public/' }
+}
+
+def paperApiVersion = '1.21.4-R0.1-SNAPSHOT'
+
+dependencies {
+    compileOnly 'io.papermc.paper:paper-api:' + paperApiVersion
+}
+
+// Upewnij się, że plugin.yml i inne zasoby są uwzględnione w jarze
+processResources {
+    def props = new Properties()
+    file("src/main/resources/plugin.yml").withInputStream {
+        props.load(it)
+    }
+    inputs.property("version", project.version)
+    filtering(org.apache.tools.ant.filters.ReplaceTokens)
+}
+
+shadowJar {
+    archiveClassifier.set('') // Usuń suffix -all z nazwy pliku JAR
+    relocate 'org.h2', 'pl.hypecode.logowanie.libs.h2'
+    // W tym projekcie nie ma zewnętrznych zależności, ale zostawiam jako przykład
+    // relocate 'com.google.gson', 'pl.hypecode.logowanie.libs.gson'
+}
+
+tasks.build {
+    dependsOn shadowJar
+}
+

@@ -1,0 +1,14 @@
+name: HYPECODE-LOGOWANIE
+version: '${version}'
+main: pl.hypecode.logowanie.HypecodeLogowanie
+api-version: '1.21'
+author: HYPECODE
+description: Premium/Cracked login system for Velocity/Bungee backend.
+
+commands:
+  login:
+    description: Loguje do serwera.
+    usage: /<command> <haslo>
+  register:
+    description: Rejestruje konto na serwerze.
+    usage: /<command> <haslo> <powtorz_haslo>

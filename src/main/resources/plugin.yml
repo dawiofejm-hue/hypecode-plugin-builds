@@ -1,0 +1,21 @@
+name: HypeCodeItems
+version: '${version}'
+main: org.hypecode.HypeCodeItems
+api-version: '1.20'
+authors: [HYPECODE]
+description: A plugin to manage HypeCode custom items.
+
+commands:
+  hypecode-items:
+    description: Main command for HypeCode items.
+    usage: /<command> [give]
+    permission: hypecodeitems.command
+    aliases: [hcitems, hci]
+
+permissions:
+  hypecodeitems.command:
+    description: Allows use of the HypeCode items command.
+    default: op
+  hypecodeitems.give:
+    description: Allows giving custom HypeCode items.
+    default: op

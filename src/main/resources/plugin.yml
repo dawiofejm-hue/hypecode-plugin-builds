@@ -1,0 +1,29 @@
+name: HYPECODE-LOGOWANIE
+version: '${version}'
+main: com.hypecode.logowanie.HypecodeLogowanie
+api-version: '1.21'
+authors: [HYPECODE]
+description: Prosty plugin do rejestracji i logowania graczy z opcją premium login.
+
+commands:
+  register:
+    description: Rejestruje konto gracza.
+    usage: /register <hasło> <powtórz_hasło>
+    permission: hypecodelogowanie.register
+    permission-message: Nie masz uprawnień do rejestracji.
+  login:
+    description: Loguje gracza.
+    usage: /login <hasło>
+    permission: hypecodelogowanie.login
+    permission-message: Nie masz uprawnień do logowania.
+
+permissions:
+  hypecodelogowanie.register:
+    description: Pozwala na użycie komendy /register.
+    default: true
+  hypecodelogowanie.login:
+    description: Pozwala na użycie komendy /login.
+    default: true
+  hypecodelogowanie.bypass:
+    description: Pozwala graczom na ominięcie systemu logowania (np. dla operatorów).
+    default: op

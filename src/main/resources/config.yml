@@ -1,0 +1,9 @@
+# Discord Bot Token - Uzyskaj go ze strony deweloperow Discord: https://discord.com/developers/applications
+discord-bot-token: "TWOJ_TOKEN_BOTA_DISCORD"
+
+# ID kanalu Discord, na ktory ma zostac wyslany embed z nagroda
+discord-channel-id: "ID_KANALU_DISCORD"
+
+# Komenda, ktora zostanie wykonana przez konsole, gdy gracz odbierze nagrode.
+# Uzyj {PLAYER} jako placeholder dla nazwy gracza.
+reward-command: "give {PLAYER} diamond 10"

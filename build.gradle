@@ -1,0 +1,52 @@
+plugins {
+    id 'java'
+    id 'com.github.johnrengelman.shadow' version '8.1.1' // Użyj nowszej wersji Shadow plugin, jeśli poprzednia powoduje problemy z Java 21
+}
+
+group 'io.github.dawio'
+version '1.0.0'
+
+java {
+    toolchain.languageVersion = JavaLanguageVersion.of(21)
+}
+
+tasks.withType(JavaCompile).configureEach { // Upewnij się, że wszystkie zadania kompilacji używają Java 21
+    options.release.set(21)
+}
+
+// Zapewnienie, że zadania shadowJar również korzystają z Java 21, jest trudniejsze
+// i często rozwiązywane poprzez aktualizację pluginu Shadow lub globalne ustawienie JVM dla Gradle.
+// Ustawienie toolchain.languageVersion powinno to załatwić.
+
+repositories {
+    mavenCentral()
+    maven { url 'https://repo.papermc.io/repository/maven-public/' }
+    maven { url 'https://m2.dv8tion.net/releases' } // JDA
+}
+
+dependencies {
+    compileOnly 'io.papermc.paper:paper-api:1.21.4-R0.1-SNAPSHOT'
+    implementation 'net.dv8tion:JDA:5.0.0-beta.23'
+}
+
+processResources {
+    def props = {
+            version = version
+    }()
+    inputs.properties props
+    filteringCharset 'UTF-8'
+    filesMatching('plugin.yml') {
+        expand props
+    }
+}
+
+shadowJar {
+    archiveClassifier.set('')
+    relocate 'okio', 'io.github.dawio.hypecodenagroda.shaded.okio'
+    relocate 'okhttp3', 'io.github.dawio.hypecodenagroda.shaded.okhttp3'
+    relocate 'org.json', 'io.github.dawio.hypecodenagroda.shaded.org.json'
+    relocate 'com.neovisionaries', 'io.github.dawio.hypecodenagroda.shaded.com.neovisionaries'
+    relocate 'net.dv8tion', 'io.github.dawio.hypecodenagroda.shaded.net.dv8tion'
+}
+
+build.dependsOn shadowJar

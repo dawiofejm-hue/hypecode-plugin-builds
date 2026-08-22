@@ -1,0 +1,41 @@
+cases:
+  ana:
+    name: "&4&lSkrzynia Anarchiczna"
+    rewards:
+      - item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: ENDER_PEARL
+          amount: 8
+        chance: 25.0
+      - item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: GOLDEN_APPLE
+          amount: 16
+        chance: 20.0
+      - item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: DIAMOND
+          amount: 32
+        chance: 15.0
+      - item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: ENCHANTED_GOLDEN_APPLE
+          amount: 2
+        chance: 5.0
+      - item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: NETHERITE_SWORD
+          amount: 1
+        chance: 3.0
+      - item:
+          ==: org.bukkit.inventory.ItemStack
+          v: 3955
+          type: NETHERITE_CHESTPLATE
+          amount: 1
+        chance: 2.5
+    locations: []

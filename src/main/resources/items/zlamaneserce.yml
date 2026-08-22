@@ -1,0 +1,28 @@
+zlamaneserce:
+  material: PURPLE_DYE
+  name: '&5&lZłamane serce'
+  lore:
+    - '&8 » &7Jest to przedmiot z:'
+    - '&8 » &feventu walentynkowego (2026)'
+    - '&r'
+    - '&8 » &7Uderz nim w przeciwnika, aby'
+    - '&8 » &7złamać jego &dserduszko&7!'
+  customModelData: 56463534
+  glow: true
+  cooldown: 40
+  unbreakable: true
+  flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+    - HIDE_UNBREAKABLE
+  effects:
+    - amplifier: 1
+      type: SLOW_FALLING
+      ambient: false
+      duration: 200
+      particles: false
+    - amplifier: 1
+      type: SLOW
+      ambient: false
+      duration: 200
+      particles: false

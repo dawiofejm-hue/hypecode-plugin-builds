@@ -1,0 +1,24 @@
+magicznycukierek:
+  material: PINK_DYE
+  name: '&d&lMagiczny Cukierek'
+  lore:
+    - '&8 » &7Magiczny cukierek z &dCukierkowego Wymiaru'
+    - '&8 » &7zdobyty podczas &fDnia Dziecka 2026&7!'
+    - '&7'
+    - '&8 » &7Kliknij &bprawym&7, aby &fzjeść &7cukierka'
+    - '&8 » &7i otrzymać &aSzybkość V &7na &f5 sekund&7.'
+  customModelData: 1
+  glow: true
+  enchantments:
+    - DURABILITY:1
+  flags:
+    - HIDE_ENCHANTS
+    - HIDE_UNBREAKABLE
+    - HIDE_ATTRIBUTES
+  unbreakable: true
+  effects:
+    - type: SPEED
+      duration: 100
+      amplifier: 4
+      ambient: false
+      particles: true

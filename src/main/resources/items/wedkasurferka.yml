@@ -1,0 +1,22 @@
+wedkasurferka:
+  material: FISHING_ROD
+  name: '&bWędka surferka'
+  lore:
+    - '&8 » &7Jest to przedmiot zdobyty podczas'
+    - '&8 » &fwydarzenia pirackiego 2026&7!'
+    - '&r'
+    - '&8 » &7Ta &aniezwykła &7wędka zapewnia ci'
+    - '&8 » &7zdumiewającą zdolność przyciągania się'
+    - '&8 » &7do &bbloków &7i &dgraczy&7!'
+  customModelData: 1
+  cooldown: 15
+  enchantments:
+    - DURABILITY:3
+  flags:
+    - HIDE_ENCHANTS
+    - HIDE_UNBREAKABLE
+    - HIDE_ATTRIBUTES
+  unbreakable: true
+  knockback:
+    forward: 2.5
+    upward: 0.9

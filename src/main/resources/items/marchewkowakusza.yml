@@ -1,0 +1,27 @@
+marchewkowakusza:
+  material: CROSSBOW
+  name: '&6&lMarchewkowa kusza'
+  lore:
+    - '&8 » &7Jest to przedmiot z &fwielkanocnego'
+    - '&8 » &fwydarzenia &7z &e2024 roku&7!'
+    - '&r'
+    - '&8 » &7Ta &aniezwykła &7kusza zapewnia ci'
+    - '&8 » &7zdumiewającą zdolność przyciągania'
+    - '&8 » &7do siebie &egraczy&7, tworząc zupełnie'
+    - '&8 » &7nowe możliwości eksploracji i walki!'
+  customModelData: 1
+  cooldown: 30
+  pull:
+    strength: 0.45
+    durationTicks: 12
+    minDistance: 1.8
+    yBoost: 0.2
+  enchantments:
+    - QUICK_CHARGE:1
+    - PIERCING:2
+    - UNBREAKING:3
+  flags:
+    - HIDE_ENCHANTS
+    - HIDE_UNBREAKABLE
+    - HIDE_ATTRIBUTES
+  unbreakable: true

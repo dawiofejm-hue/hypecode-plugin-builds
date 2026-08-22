@@ -1,0 +1,18 @@
+krewwampira:
+  material: BEETROOT_SOUP
+  maxStackSize: 64
+  name: '&c&lKrew wampira'
+  lore:
+    - '&8 » &7Jest to przedmiot z:'
+    - '&8 » &feventu halloween (2023)'
+    - '&r'
+    - '&8 » &7Po kliknięciu uleczy Cię'
+    - '&8 » &7do &cpełnego HP&7!'
+  customModelData: 1
+  glow: false
+  flags:
+    - HIDE_ENCHANTS
+    - HIDE_UNBREAKABLE
+    - HIDE_ATTRIBUTES
+  unbreakable: false
+  cooldown: 80

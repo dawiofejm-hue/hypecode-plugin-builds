@@ -1,0 +1,15 @@
+sniezka:
+  material: SNOWBALL
+  name: '&f&lMagiczna Śnieżka'
+  lore:
+    - '&8 » &7Specjalna śnieżka zwalniająca wrogów.'
+  customModelData: 1
+  cooldown: 5
+  unbreakable: true
+  flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+  effects:
+    - type: SLOW
+      duration: 100
+      amplifier: 1

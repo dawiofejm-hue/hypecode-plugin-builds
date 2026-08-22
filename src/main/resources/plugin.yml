@@ -1,0 +1,11 @@
+name: HypecodeAnarchiaCustomItems
+version: '1.0.0'
+main: pl.dawio.hypecodeanarchiacustomitems.HypecodeAnarchiaCustomItems
+api-version: '1.21'
+author: dawio
+description: Customowe przedmioty anarchy z zarzadzaniem regionami i blokadami bez uciazliwych powiadomien na czacie
+commands:
+  hypcodeitems:
+    description: Glowne menu itemow customowych oraz zarzadzanie regionami
+    aliases: [anarchiacustomitems, customitems, citems]
+    permission: hypecode.admin

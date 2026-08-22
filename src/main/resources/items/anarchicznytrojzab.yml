@@ -1,0 +1,20 @@
+anarchicznytrojzab:
+  material: TRIDENT
+  name: '&4Anarchiczny trójząb'
+  lore:
+    - '&fCzas przeładowania 10s'
+    - '&r'
+    - '&7Ten &ctrójząb &7posiada szybsze'
+    - '&7przeładowanie niż klasyczny!'
+  customModelData: 1
+  cooldown: 10
+  enchantments:
+    - RIPTIDE:4
+    - CHANNELING:1
+    - IMPALING:5
+    - LOYALTY:4
+    - UNBREAKING:4
+  flags:
+    - HIDE_UNBREAKABLE
+    - HIDE_ATTRIBUTES
+  unbreakable: true

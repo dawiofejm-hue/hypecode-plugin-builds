@@ -1,0 +1,22 @@
+koronaanarchii:
+  material: GOLDEN_HELMET
+  name: '&6&lKorona Anarchii'
+  lore:
+    - '&8 » &7Potężna korona władcy anarchii.'
+    - '&r'
+    - '&8 » &7Gdy założysz ją na &egłowę&7, otrzymujesz stałe efekty:'
+    - '&8 ➤ &eSzybkość II'
+    - '&8 ➤ &6Odporność na ogień I'
+    - '&8 ➤ &cSiła II'
+    - '&8 ➤ &9Odporność III'
+    - '&8 ➤ &aSzczęście I'
+  customModelData: 1
+  glow: true
+  enchantments:
+    - PROTECTION_ENVIRONMENTAL:4
+    - DURABILITY:3
+  flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+    - HIDE_UNBREAKABLE
+  unbreakable: true

@@ -1,0 +1,22 @@
+lukkupidyna:
+  material: BOW
+  name: '&4Łuk kupidyna'
+  lore:
+    - '&r'
+    - '&5&lSpecjalny przedmiot!'
+    - '&7Masz szanse, że trafiony przez'
+    - '&7Ciebie gracz zostanie &doślepiony&7!'
+  customModelData: 1
+  cooldown: 30
+  chance: 30
+  effectDuration: 5
+  enchantments:
+    - ARROW_FIRE:1
+    - ARROW_DAMAGE:4
+    - DURABILITY:3
+    - ARROW_INFINITE:1
+  flags:
+    - HIDE_ENCHANTS
+    - HIDE_UNBREAKABLE
+    - HIDE_ATTRIBUTES
+  unbreakable: true

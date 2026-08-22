@@ -1,0 +1,15 @@
+name: hypecode-case
+version: '1.0.0'
+main: pl.hypecode.caseplugin.HypeCasePlugin
+api-version: '1.21'
+author: HypeCode
+description: Zaawansowany plugin na skrzynki z animacjami i otwieraniem masowym
+commands:
+  hypecode-case:
+    description: Glowna komenda zarzadzania skrzynkami HypeCode
+    aliases: [case, skrzynki, hcase]
+    permission: hypecode.case.admin
+permissions:
+  hypecode.case.admin:
+    description: Dostep do komend administracyjnych skrzynek
+    default: op

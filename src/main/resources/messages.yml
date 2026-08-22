@@ -1,0 +1,22 @@
+messages:
+  prefix: '&8[&6CustomItems&8] '
+  commands:
+    player-only: '&cTa komenda jest dostepna tylko dla graczy.'
+    no-admin: '&cBrak uprawnien administratora.'
+    no-region: '&cBrak uprawnien do zarzadzania regionami.'
+  region:
+    wand-received: '&aOtrzymales rozdzke do zaznaczania regionow!'
+    point-one: '&aUstawiono punkt 1: &e{x}, {y}, {z}'
+    point-two: '&aUstawiono punkt 2: &e{x}, {y}, {z}'
+    create-usage: '&cPoprawne uzycie: /hypcodeitems region create <nazwa> <spawn|pvp|custom>'
+    already-exists: '&cRegion o nazwie &e{name} &cjuz istnieje.'
+    select-points: '&cMusisz najpierw zaznaczyc oba punkty rozdzka!'
+    created: '&aUtworzono nowy region: &e{name}'
+    delete-usage: '&cPoprawne uzycie: /hypcodeitems region delete <nazwa>'
+    not-exists: '&cRegion &e{name} &cnie istnieje.'
+    deleted: '&cUsunieto region &e{name}'
+    usage: '&cKomendy: wand, create, list, delete'
+    item-blocked: '&cZablokowano {item} &cw regionie &e{region}'
+    item-unblocked: '&aOdblokowano {item} &aw regionie &e{region}'
+    blocked-usage: '&cTen przedmiot jest zablokowany w tej strefie!'
+    cooldown: '&cMusisz odczekac jeszcze &e{time}s &cprzed ponownym uzyciem!'

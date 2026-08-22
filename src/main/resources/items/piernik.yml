@@ -1,0 +1,22 @@
+piernik:
+  material: COOKIE
+  name: '&6&lPiernik'
+  lore:
+    - '&8 » &7Jest to przedmiot z:'
+    - '&8 » &feventu świątecznego (2024)'
+    - ''
+    - '&8 » &7Po zjedzeniu &epiernika &7otrzymujesz'
+    - '&8 » &7efekt &aszybkości kopania 10&7!'
+  customModelData: 346521
+  cooldown: 70
+  enchantments:
+    - DURABILITY:1
+  flags:
+    - HIDE_ENCHANTS
+    - HIDE_UNBREAKABLE
+    - HIDE_ATTRIBUTES
+  unbreakable: true
+  effects:
+    - type: FAST_DIGGING
+      duration: 200
+      amplifier: 9

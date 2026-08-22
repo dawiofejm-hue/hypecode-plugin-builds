@@ -1,0 +1,131 @@
+menu:
+  title: '&8⚡ &6Customowe Przedmioty &8({page}/{pages})'
+  size: 54
+  filler:
+    material: GRAY_STAINED_GLASS_PANE
+    name: ' '
+  item-slots: '0-44'
+  previous-button:
+    slot: 45
+    material: ARROW
+    name: '&e← Poprzednia strona'
+  close-button:
+    slot: 49
+    material: BARRIER
+    name: '&cZamknij'
+  next-button:
+    slot: 53
+    material: ARROW
+    name: '&eNastępna strona →'
+
+regions:
+  wand:
+    material: BLAZE_ROD
+    name: '&e⚡ &fRóżdżka regionów'
+    lore:
+      - '&7Lewy przycisk: &fpunkt 1'
+      - '&7Prawy przycisk: &fpunkt 2'
+  list-menu:
+    title: '&e⚡ &fREGIONY &7({page}/{pages})'
+    size: 54
+    item-slots: '0-44'
+    filler:
+      material: GRAY_STAINED_GLASS_PANE
+      name: ' '
+    region-item:
+      material: PAPER
+      name: '&e{name}'
+      lore:
+        - '&8» &7Typ: &f{type}'
+        - ''
+        - '&aKliknij LPM, aby zarządzać blokadami!'
+        - '&cKliknij PPM, aby usunąć!'
+    previous-button:
+      slot: 45
+      material: ARROW
+      name: '&e← Poprzednia strona'
+    close-button:
+      slot: 49
+      material: BARRIER
+      name: '&cZamknij'
+    instructions-button:
+      slot: 50
+      material: BOOK
+      name: '&6Jak dodać region?'
+      lore:
+        - '&7Kliknij, aby otworzyć instrukcję.'
+        - '&7Użyj /hypcodeitems region wand'
+    next-button:
+      slot: 53
+      material: ARROW
+      name: '&eNastępna strona →'
+  blocks-menu:
+    title: '&e⚡ &fBLOKADY: {region} &7({page}/{pages})'
+    size: 54
+    item-slots: '0-44'
+    filler:
+      material: GRAY_STAINED_GLASS_PANE
+      name: ' '
+    previous-button:
+      slot: 45
+      material: ARROW
+      name: '&e← Poprzednia strona'
+    type-button:
+      slot: 47
+      material: REPEATER
+      name: '&6Typ regionu'
+      lore:
+        - '&8» &7Wybierz typ regionu:'
+        - '&8➤ {spawn}Spawn &7- blokuje wszystkie przedmioty'
+        - '&8➤ {pvp}PvP &7- blokuje niszczenie'
+        - '&8➤ {custom}Custom &7- własna lista blokad'
+        - ''
+        - '&aKliknij LPM, aby przełączyć!'
+        - ''
+        - '&7Aktualny typ: &f{type}'
+    back-button:
+      slot: 48
+      material: BARRIER
+      name: '&cPowrót do regionów'
+    add-button:
+      slot: 49
+      material: LIME_DYE
+      name: '&eDodaj blokadę'
+      lore:
+        - ''
+        - '&8» &7Dodaj przedmiot do listy blokad'
+        - '&8» &7w tym regionie.'
+        - ''
+        - '&aKliknij LPM, aby dodać!'
+    next-button:
+      slot: 53
+      material: ARROW
+      name: '&eNastępna strona →'
+  items-menu:
+    title: '&e⚡ &fDODAJ BLOKADĘ: {region} &7({page}/{pages})'
+    size: 54
+    item-slots: '0-44'
+    filler:
+      material: GRAY_STAINED_GLASS_PANE
+      name: ' '
+    item-lore:
+      - '&a✔ Przedmiot może zostać zablokowany'
+      - '&eKliknij, aby dodać blokadę!'
+    previous-button:
+      slot: 45
+      material: ARROW
+      name: '&e← Poprzednia strona'
+    back-button:
+      slot: 49
+      material: BARRIER
+      name: '&cPowrót do blokad'
+    next-button:
+      slot: 53
+      material: ARROW
+      name: '&eNastępna strona →'
+  instruction-book:
+    material: WRITTEN_BOOK
+    title: 'Jak dodac region?'
+    author: 'Hypecode'
+    pages:
+      - "&6&lJak dodać region?\n\n&7» &eRegiony tworzysz komendami:\n&8- &f/hypcodeitems region wand\n\n&7» &eZaznacz 2 punkty różdżką:\n&8- &f/hypcodeitems region create <nazwa> <spawn|pvp|custom>\n&8- &f/hypcodeitems region list\n&8- &f/hypcodeitems region delete <nazwa>"

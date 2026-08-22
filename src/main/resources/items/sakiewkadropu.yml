@@ -1,0 +1,19 @@
+sakiewkadropu:
+  material: RABBIT_FOOT
+  name: '&a&lSakiewka dropu'
+  lore:
+    - '&7'
+    - '&8 » &7Posiadając ten przedmiot w'
+    - '&8 » &7ekwipunku po &czabiciu &7dowolnego'
+    - '&8 » &fgracza &7jego przedmioty trafiają'
+    - '&8 » &7do twojej &asakiewki&7!'
+    - '&7'
+    - '&8 » &eKliknij PRAWYM, aby otworzyć sakiewkę!'
+    - '&7'
+  customModelData: 1
+  enchantments: []
+  flags:
+    - HIDE_ENCHANTS
+    - HIDE_UNBREAKABLE
+    - HIDE_ATTRIBUTES
+  unbreakable: true

@@ -1,0 +1,15 @@
+piekielnatarcza:
+  material: SHIELD
+  name: '&6Piekielna tarcza'
+  lore:
+    - '&8 » &7Posiada &f25% szansy &7na odbicie '
+    - '&8 » &cataku &7wroga!'
+  customModelData: 0
+  cooldown: 5
+  reflectChance: 25
+  enchantments: []
+  flags:
+    - HIDE_ENCHANTS
+    - HIDE_UNBREAKABLE
+    - HIDE_ATTRIBUTES
+  unbreakable: false

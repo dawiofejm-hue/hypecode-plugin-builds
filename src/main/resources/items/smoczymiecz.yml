@@ -1,0 +1,19 @@
+smoczymiecz:
+  material: NETHERITE_SWORD
+  name: '&d&lSmoczy miecz'
+  lore:
+    - '&8 » &7Posiada on możliwość strzelania'
+    - '&8 » &dperłami kresu&7!'
+  customModelData: 1
+  cooldown: 80
+  enchantments:
+    - FIRE_ASPECT:2
+    - LOOTING:3
+    - MENDING:1
+    - DAMAGE_ALL:6
+    - DURABILITY:3
+  flags:
+    - HIDE_ENCHANTS
+    - HIDE_UNBREAKABLE
+    - HIDE_ATTRIBUTES
+  unbreakable: true

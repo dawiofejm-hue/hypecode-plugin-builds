@@ -1,0 +1,31 @@
+zatrutyolowek:
+  material: LIME_CANDLE
+  name: '&a&lZatruty ołówek'
+  lore:
+    - '&8 » &7Jest to przedmiot zdobyty z'
+    - '&8 » &fwydarzenia szkolnego 2024&7!'
+    - '&r'
+    - '&8 » &7Po uderzeniu przeciwnika'
+    - '&8 » &7otrzymuje on &ctrujący efekt&7!'
+  customModelData: 14
+  glow: false
+  cooldown: 0
+  enchantments:
+    - DAMAGE_ALL:2
+    - KNOCKBACK:1
+  flags:
+    - HIDE_ENCHANTS
+    - HIDE_ATTRIBUTES
+    - HIDE_UNBREAKABLE
+  unbreakable: true
+  effects:
+    - particles: false
+      duration: 30
+      ambient: false
+      type: POISON
+      amplifier: 1
+    - particles: false
+      duration: 30
+      ambient: false
+      type: WEAKNESS
+      amplifier: 1
